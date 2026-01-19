@@ -8,7 +8,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 public class Main {
 
     public static void main(String[] args) throws Exception {
-
+ 
         String url =
             "https://api.worldbank.org/v2/country/US/indicator/NY.GDP.MKTP.CD?format=json";
 
